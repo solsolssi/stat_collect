@@ -7,6 +7,8 @@ PROJECT="$(cd "$(dirname "$0")/.." && pwd)"
 export AIRFLOW_HOME="${AIRFLOW_HOME:-$HOME/airflow}"
 export STATPIPE_HOME="${STATPIPE_HOME:-$PROJECT}"
 AIRFLOW_BIN="${AIRFLOW_BIN:-$AIRFLOW_HOME/.venv/bin/airflow}"
+# standalone 은 scheduler·api-server 등을 'airflow' 이름으로 다시 띄우므로 가상환경 bin 을 PATH 앞에 둔다.
+export PATH="$(dirname "$AIRFLOW_BIN"):$PATH"
 source "$PROJECT/deploy/smtp_password.sh"
 cd "$AIRFLOW_HOME"
 exec caffeinate -i "$AIRFLOW_BIN" standalone
