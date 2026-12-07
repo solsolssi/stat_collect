@@ -1,0 +1,15 @@
+# 실행 중 생기는 자료·DB (제출 원고, 실행 결과, 보관본)
+data/
+
+# 설치 묶음과 백업
+_설치파일_*.tar.gz
+*.bak-*
+*.bak
+
+# 로컬 도구·OS
+.claude/
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

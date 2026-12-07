@@ -1,0 +1,5 @@
+openpyxl>=3.1
+# 운영 DB를 PostgreSQL로 쓸 때
+# psycopg[binary]>=3.2
+# 시험 실행
+pytest>=8
